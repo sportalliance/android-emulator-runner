@@ -50,10 +50,11 @@ jobs:
         npm run lint
         npm test
 
-    - uses: actions/setup-java@v5
+    - uses: actions/setup-java@v6
       with:
-        distribution: 'zulu'
+        distribution: 'temurin'
         java-version: 25
+        verify-signature: true
 
     - uses: gradle/actions/setup-gradle@v6
 
